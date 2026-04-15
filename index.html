@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Gabriel | Desenvolvedor Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-bg"></canvas>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">&lt;Nathangch /&gt;</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Repositórios</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="Nathan Gabriel">Nathan Gabriel</h1>
+                </div>
+                <h2 class="typewriter"><span id="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fa-brands fa-html5"></i> HTML</span>
+                    <span class="badge"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                    <span class="badge"><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span class="badge"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+                </div>
+                <a href="#projetos" class="cta-btn">Explorar Projetos <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper glass-panel">
+                    <img src="https://avatars.githubusercontent.com/Nathangch" alt="Nathan Gabriel">
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about section-fade" style="min-height: auto; padding-top: 100px; padding-bottom: 30px;">
+            <div class="section-title" style="margin-bottom: 2rem;">
+                <h2>&lt; Sobre Mim /&gt;</h2>
+            </div>
+            <div class="about-content glass-panel" style="margin-bottom: 2rem; width: 100%; max-width: 1000px;">
+                <div class="terminal-header">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="terminal-title">bash - neofetch</div>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="prompt">nathangch@dev:~$</span> cat about.txt</p>
+                    <p class="terminal-text">
+                        Em formação como desenvolvedor web, atuando em projetos interativos. 
+                        Experiência com HTML, CSS, JavaScript e Git. Tenho forte curiosidade por UI/UX e desenvolvimento de games.
+                    </p>
+                    <p><span class="prompt">nathangch@dev:~$</span> pwd</p>
+                    <p class="terminal-text">/home/Araxá-MG</p>
+                    <p><span class="prompt">nathangch@dev:~$</span> <span class="blink">_</span></p>
+                </div>
+            </div>
+
+            <!-- Jogo DB - SQL Quest -->
+            <div class="sql-game-container">
+                <div class="section-title" style="margin-bottom: 1.5rem;">
+                    <h2 style="font-size: 1.8rem; color: #ffcc00;"><i class="fa-solid fa-database"></i> DB Quest!</h2>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Um terminal educativo inspirado em jogos de automação.</p>
+                </div>
+                
+                <div class="sql-game-wrapper">
+                    <div class="sql-sidebar glass-panel">
+                        <h3 style="color:var(--accent-cyan); font-family:var(--font-code); margin-bottom:10px;">
+                            Quest <span id="quest-id">1</span>
+                        </h3>
+                        <p id="quest-desc" style="font-size: 0.9rem; margin-bottom: 20px;">
+                            Vamos listar os dados da fazenda. Digite <strong>SELECT * FROM colheita</strong> e execute!
+                        </p>
+                        <div id="quest-status" style="padding:5px 10px; background:rgba(255,77,77,0.2); color:#ff4d4d; border-radius:4px; text-align:center; font-weight:bold; font-size:0.8rem; margin-bottom: 15px;">
+                            Pendente
+                        </div>
+                        <button id="restart-game-btn" class="run-btn" style="display: none; width: 100%; margin-bottom: 20px; background: #ffcc00; color: #000;"><i class="fa-solid fa-rotate-right"></i> Recomeçar Jogo</button>
+
+                        <div style="margin-top: auto; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;">
+                            <style>
+                                .sql-dict-details summary::marker { display: none; content: ""; }
+                                .sql-dict-details summary::-webkit-details-marker { display: none; }
+                            </style>
+                            <details class="sql-dict-details">
+                                <summary class="run-btn" style="background: rgba(255,255,255,0.05); color: var(--accent-purple); width: 100%; text-align: left; display: flex; justify-content: space-between; align-items: center; list-style: none;">
+                                    <span><i class="fa-solid fa-book"></i> Dicionário SQL</span>
+                                    <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i>
+                                </summary>
+                                <div style="background: rgba(0,0,0,0.3); padding: 10px; border-radius: 4px; margin-top: 5px; font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; max-height: 150px; overflow-y: auto; text-align: left;">
+                                    <p style="margin-bottom: 6px;"><strong>SELECT:</strong> Ler e mostrar resultados.</p>
+                                    <p style="margin-bottom: 6px;"><strong>UPDATE:</strong> Editar ou atualizar valores.</p>
+                                    <p style="margin-bottom: 6px;"><strong>DELETE:</strong> Excluir dados do banco.</p>
+                                    <p style="margin-bottom: 6px;"><strong>WHERE:</strong> Condição de filtro (ex: WHERE id = 1).</p>
+                                    <p style="margin-bottom: 6px;"><strong>SET:</strong> Define um valor no UPDATE (ex: SET qtd = 50).</p>
+                                    <p style="margin-bottom: 6px;"><strong>FROM:</strong> Indica a tabela alvo (ex: FROM colheita).</p>
+                                    <p style="margin-bottom: 0;"><strong>*:</strong> Asterisco diz "todas as colunas".</p>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                    
+                    <div class="sql-main glass-panel">
+                        <div class="sql-editor-header">
+                            <span style="font-family:var(--font-code); color:var(--text-muted);"><i class="fa-solid fa-code"></i> Terminal DB</span>
+                            <button id="run-sql" class="run-btn"><i class="fa-solid fa-play"></i> Run</button>
+                        </div>
+                        <textarea id="sql-input" spellcheck="false" placeholder="Use seus scripts SQL aqui..."></textarea>
+                        
+                        <div class="sql-output-header">Console Output:</div>
+                        <div id="sql-msg" class="sql-msg" style="color:var(--text-muted);">Aguardando comando...</div>
+                        <div id="sql-output" class="sql-output"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projects section-fade">
+            <div class="section-title">
+                <h2>&lt; Repositórios GitHub /&gt;</h2>
+                <p>Meus projetos recentes de código aberto</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel" style="--accent: #00ffcc">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/NicolleDoceseEventos" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>NicolleDoceseEventos</h3>
+                    <p>Landing page moderna, dinâmica e responsiva para divulgar os serviços de uma empresa especializada em festas infantis.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel" style="--accent: #b026ff">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/Dropout" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>Dropout <i class="fa-solid fa-star star-icon"></i> 1</h3>
+                    <p>Jogo de ski inspirado no jogo Alto's Adventure, criado com biomas dinâmicos e desenvolvimento modular.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Pygame</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel" style="--accent: #ffcc00">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/termo4" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>termo4</h3>
+                    <p>Cópia do popular jogo de adivinhação de palavras adaptado para web.</p>
+                    <div class="tech-stack">
+                        <span>JavaScript</span>
+                        <span>Lógica Web</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-panel" style="--accent: #ff4d4d">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/HeavenorHellGame" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>HeavenorHellGame</h3>
+                    <p>Desenvolvimento interativo na criação de um minigame focado em HTML para navegador.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>Design Interativo</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-panel" style="--accent: #00ffcc">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/EcoPower-game" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>EcoPower-game</h3>
+                    <p>Game de conscientização ecológica desenvolvido com conceitos de programação orientada a eventos.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-panel" style="--accent: #0088ff">
+                    <div class="project-header">
+                        <i class="fa-regular fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/Nathangch/PingPong" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>PingPong</h3>
+                    <p>Um pequeno projeto de PingPong focado na aprendizagem de detecção de colisões e física.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact section-fade">
+            <div class="section-title">
+                <h2>&lt; Contato /&gt;</h2>
+            </div>
+            <div class="contact-links">
+                <a href="https://github.com/Nathangch" target="_blank" class="glass-btn">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/nathan-hortiz-b34475266/" target="_blank" class="glass-btn">
+                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                </a>
+                <a href="mailto:nathan.gabriel.180903@gmail.com" class="glass-btn">
+                    <i class="fa-regular fa-envelope"></i> Email
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com <i class="fa-solid fa-heart" style="color: #ff4d4d"></i> &amp; <i class="fa-solid fa-mug-hot"></i> por Nathan Gabriel</p>
+    </footer>
+
+    <!-- Sidebar Toggle Button -->
+    <button id="sidebar-toggle" class="sidebar-toggle-btn">
+        <i class="fa-solid fa-toolbox"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <div id="tools-sidebar" class="sidebar glass-panel">
+        <div class="sidebar-header">
+            <h3>&lt; DevTools /&gt;</h3>
+            <button id="close-sidebar" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="sidebar-content">
+            <!-- Tools Navigation -->
+            <div class="tools-nav">
+                <button class="tool-tab active" data-target="calc"><i class="fa-solid fa-calculator"></i> Calc</button>
+                <button class="tool-tab" data-target="notes"><i class="fa-solid fa-file-lines"></i> Notas</button>
+                <button class="tool-tab" data-target="tasks"><i class="fa-solid fa-list-check"></i> Tarefas</button>
+            </div>
+
+            <!-- Calculadora -->
+            <div id="tool-calc" class="tool-panel active">
+                <div class="calculator">
+                    <input type="text" id="calc-display" disabled>
+                    <div class="calc-keys">
+                        <button class="calc-btn" onclick="calcAppend('7')">7</button>
+                        <button class="calc-btn" onclick="calcAppend('8')">8</button>
+                        <button class="calc-btn" onclick="calcAppend('9')">9</button>
+                        <button class="calc-btn calc-op" onclick="calcAppend('/')">/</button>
+                        
+                        <button class="calc-btn" onclick="calcAppend('4')">4</button>
+                        <button class="calc-btn" onclick="calcAppend('5')">5</button>
+                        <button class="calc-btn" onclick="calcAppend('6')">6</button>
+                        <button class="calc-btn calc-op" onclick="calcAppend('*')">*</button>
+                        
+                        <button class="calc-btn" onclick="calcAppend('1')">1</button>
+                        <button class="calc-btn" onclick="calcAppend('2')">2</button>
+                        <button class="calc-btn" onclick="calcAppend('3')">3</button>
+                        <button class="calc-btn calc-op" onclick="calcAppend('-')">-</button>
+                        
+                        <button class="calc-btn calc-clear" onclick="calcClear()">C</button>
+                        <button class="calc-btn" onclick="calcAppend('0')">0</button>
+                        <button class="calc-btn calc-eval" onclick="calcEval()">=</button>
+                        <button class="calc-btn calc-op" onclick="calcAppend('+')">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloco de Notas -->
+            <div id="tool-notes" class="tool-panel">
+                <input type="text" id="note-title" placeholder="Título da nota (opcional)..." class="note-input">
+                <textarea id="notepad" placeholder="Escreva sua anotação aqui..."></textarea>
+                <button id="save-notes" class="tool-btn"><i class="fa-solid fa-floppy-disk"></i> Gravar Nota</button>
+                
+                <div class="saved-notes-container">
+                    <h4><i class="fa-solid fa-folder-open"></i> Notas Salvas</h4>
+                    <div id="saved-notes-list" class="saved-notes-list"></div>
+                </div>
+            </div>
+
+            <!-- Lista de Tarefas -->
+            <div id="tool-tasks" class="tool-panel">
+                <div class="task-input">
+                    <input type="text" id="new-task" placeholder="Nova tarefa...">
+                    <button id="add-task" class="tool-btn">+</button>
+                </div>
+                <ul id="task-list" class="task-list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
